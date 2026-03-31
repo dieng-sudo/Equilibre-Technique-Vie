@@ -1,0 +1,13 @@
+# Métadonnées Mac
+__MACOSX/
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
